@@ -26,10 +26,11 @@ const STAGES = [
                 o: [
                     "Buat poster yang bagus dan menarik",
                     "Tentukan pesan, rancang tata letak, buat gambar dan teks, lalu periksa",
-                    "Cetak dulu, isinya dipikirkan belakangan"
+                    "Cetak dulu, isinya dipikirkan belakangan",
+                    "Buat gambar sebanyak-banyaknya, lalu pilih yang paling disukai sebagai pesan poster"
                 ],
                 a: 1,
-                k: "Pemecahan yang baik menyebut bagian yang jelas dan berurutan, bukan tujuan yang kabur."
+                k: "Pemecahan yang baik menyebut bagian yang jelas dan berurutan, bukan tujuan yang kabur. Pesan harus ditentukan lebih dulu, bukan dicari dari gambar yang sudah jadi."
             },
             {
                 // Tipe split: n.o = beberapa cara memecah, hanya satu yang punya kids.
@@ -94,10 +95,11 @@ const STAGES = [
                 o: [
                     "Supaya setiap bagian lebih mudah dikerjakan dan diperiksa",
                     "Supaya pekerjaan terlihat lebih banyak",
-                    "Supaya tidak perlu dikerjakan"
+                    "Supaya tidak perlu dikerjakan",
+                    "Supaya masalah menjadi lebih rumit sehingga lebih banyak orang yang terlibat"
                 ],
                 a: 0,
-                k: "Bagian kecil lebih mudah dipahami, dibagi, dan diperiksa."
+                k: "Bagian kecil lebih mudah dipahami, dibagi, dan diperiksa. Tujuan memecah adalah menyederhanakan, bukan merumitkan."
             }
         ]
     },
@@ -168,10 +170,11 @@ const STAGES = [
                 o: [
                     "Kita bisa membagi tugas dan melihat bagian yang belum digarap",
                     "Langkah menjadi lebih banyak",
-                    "Tidak ada gunanya"
+                    "Tidak ada gunanya",
+                    "Langkah bisa dikerjakan secara acak karena sudah punya kelompok"
                 ],
                 a: 0,
-                k: "Kelompok membantu membagi pekerjaan dan memeriksa kelengkapan."
+                k: "Kelompok membantu membagi pekerjaan dan memeriksa kelengkapan. Kelompok tidak menghapus ketergantungan antarlangkah."
             }
         ]
     },
@@ -198,12 +201,13 @@ const STAGES = [
                 t: "choice",
                 p: "Menyiapkan presentasi: menentukan topik, mencari bahan, menyusun slide, lalu tampil. Satu langkah penting belum ada. Apa itu?",
                 o: [
-                    "Berlatih presentasi",
                     "Membeli makanan ringan",
-                    "Mengganti tema ponsel"
+                    "Menghias slide dengan animasi sebanyak-banyaknya",
+                    "Mengganti tema ponsel",
+                    "Berlatih presentasi"
                 ],
-                a: 0,
-                k: "Berlatih menjembatani penyusunan slide dan tampil di depan kelas."
+                a: 3,
+                k: "Berlatih menjembatani penyusunan slide dan tampil di depan kelas. Animasi hanya mempercantik slide dan bukan langkah yang hilang."
             },
             {
                 t: "pick",
@@ -223,12 +227,13 @@ const STAGES = [
                 f: 1,
                 p: "Refleksi: bagaimana cara memeriksa sebuah pemecahan masalah?",
                 o: [
-                    "Mencari langkah yang hilang atau tidak perlu",
                     "Menambah langkah sebanyak mungkin",
-                    "Menghapus langkah secara acak"
+                    "Mencari langkah yang hilang atau tidak perlu",
+                    "Menghapus langkah secara acak",
+                    "Memeriksa hanya langkah terakhir karena paling menentukan hasil"
                 ],
-                a: 0,
-                k: "Pemeriksaan yang baik menilai kelengkapan dan relevansi setiap langkah."
+                a: 1,
+                k: "Pemeriksaan yang baik menilai kelengkapan dan relevansi setiap langkah, bukan hanya satu langkah."
             }
         ]
     },
@@ -289,12 +294,13 @@ const STAGES = [
                 f: 1,
                 p: "Refleksi: mana ciri pemecahan masalah yang baik?",
                 o: [
-                    "Bagiannya jelas, tidak tumpang tindih, dan mencakup seluruh masalah",
                     "Bagiannya sebanyak mungkin",
-                    "Hanya satu bagian yang sangat besar"
+                    "Hanya satu bagian yang sangat besar",
+                    "Bagiannya jelas, tidak tumpang tindih, dan mencakup seluruh masalah",
+                    "Bagiannya saling tumpang tindih agar tidak ada yang terlewat"
                 ],
-                a: 0,
-                k: "Pemecahan yang baik lengkap dan setiap bagiannya punya tugas yang jelas."
+                a: 2,
+                k: "Pemecahan yang baik lengkap dan setiap bagiannya punya tugas yang jelas. Tumpang tindih justru membuat pekerjaan ganda dan tanggung jawab tidak jelas."
             }
         ]
     },
@@ -364,12 +370,13 @@ const STAGES = [
                 f: 1,
                 p: "Refleksi: mengapa urutan langkah penting?",
                 o: [
-                    "Beberapa langkah bergantung pada hasil langkah sebelumnya",
                     "Supaya cepat selesai apa pun urutannya",
-                    "Urutan tidak pernah penting"
+                    "Beberapa langkah bergantung pada hasil langkah sebelumnya",
+                    "Urutan tidak pernah penting",
+                    "Supaya setiap langkah dikerjakan bersamaan agar waktu lebih hemat"
                 ],
-                a: 0,
-                k: "Langkah yang bergantung pada langkah lain harus menunggu hasilnya."
+                a: 1,
+                k: "Langkah yang bergantung pada langkah lain harus menunggu hasilnya. Langkah yang tidak saling bergantung baru boleh dikerjakan bersamaan."
             }
         ]
     }

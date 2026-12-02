@@ -128,6 +128,17 @@ api.STAGES.forEach((st, si) =>
 );
 cek(`semua ${api.STAGES.reduce((a, s) => a + s.qs.length, 0)} soal dirender`, rusak, 0);
 
+/* ===== 3-pilihan. Soal choice: tepat 4 opsi, kunci valid, tidak ada opsi kembar ===== */
+const choiceRusak = [];
+api.STAGES.forEach((st, si) =>
+    st.qs.forEach((q, qi) => {
+        if (q.t !== 'choice') return;
+        const unik = new Set(q.o).size === q.o.length;
+        if (q.o.length !== 4 || !Number.isInteger(q.a) || q.a < 0 || q.a > 3 || !unik) choiceRusak.push(`${si + 1}.${qi + 1}`);
+    }),
+);
+cek('semua soal choice: 4 opsi, kunci valid, opsi unik', choiceRusak, []);
+
 /* ===== 3a. Ilustrasi: berkas ada di disk, kunci ikon cocok dengan bank soal ===== */
 const berkasIlus = new Set();
 Object.values(api.ILUS).forEach((v) =>
